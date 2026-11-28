@@ -196,7 +196,7 @@ h1 span {
 .hero-visual {
   overflow: hidden;
   border-radius: .85rem;
-  background: var(--lavender);
+  background: #fff;
 }
 
 .hero-visual img {
@@ -204,6 +204,9 @@ h1 span {
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
+  object-position: center top;
+  transform: scale(1.25);
+  transform-origin: center 20%;
 }
 
 .section {
